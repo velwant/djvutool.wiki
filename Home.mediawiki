@@ -1,0 +1,27 @@
+= DjVutool =
+
+'''DjVutool''' je shellový skript určený pro práci s DjVu soubory a zpracování bitmapových skenů do DjVu souborů v prostředí GNU/Linux.
+
+Pro práci s textem využívá standardních unixových nástrojů<ref>awk, sed, vim</ref> ale využívá i další open source nástroje:
+
+* utility z '''DjVuLibre'''<ref>[http://sourceforge.net/projects/djvu DjVuLibre]</ref>
+* enkódovací utilitu '''didjvu''' při separaci černobílé masky s využitím pokročilých algoritmů z <ref>[http://jwilk.net/software/didjvu didjvu] - autor Jakub Wilk</ref>
+* OCR nadstavbu '''ocrodjvu''' k rozpoznávání textu<ref>[http://jwilk.net/software/ocrodjvu ocrodjvu] - autor Jakub Wilk</ref>
+* nástroje z balíku '''ImageMagick''' (pouze v omezené míře při detekci vrstev u MNG souborů)<ref>[http://www.imagemagick.org ImageMagick]</ref>
+* Nástroj xmllint z '''libxml2-utils''' při extrakci částí XML kódu u souborů DjVuXML <ref>[http://xmlsoft.org/]</ref>
+* aktuálně se nepoužívá - XML command line toolkit  '''xmlstarlet'''<ref>[http://xmlstar.sourceforge.net xmlstarlet]</ref>
+
+S jeho pomocí lze:
+
+* Generovat DjVu soubory z bitmapových skenů uložených do různých formátů
+* Přidávat nové stránky do DjVu svazků
+* Přesouvat stránky v rámci DjVu svazku
+* Odstraňovat stránky z DjVu svazku
+* Exportovat a importovat data skryté textové vrstvy i celé DjVu stránky z DjVu svazků
+* Editovat obsah (''outline'') a meta atributy DjVu souborů
+* Vkládat navigační prvky a poznámky do DjVu souborů
+* …
+
+Po vyexportování obsahu skryté textové vrstvy lze použít pro další zpracování obsahu použít javascriptový editor '''WebDjVuTextEd'''<ref>[http://sourceforge.net/projects/webdjvutexted WebDjVuTextEd] autor Ferenc Veres</ref>, a upravené XML soubory importovat zpět.
+
+Pro generování hyperlinků je vhodný nástroj  '''djvusmooth'''<ref>[http://jwilk.net/software/djvusmooth djvusmooth] - autor Jakub Wilk</ref>.
